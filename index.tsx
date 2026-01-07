@@ -1,7 +1,7 @@
 
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import App from './App';
+import MainApp from './MainApp';
 
 /**
  * World-Class Entry Point
@@ -20,7 +20,7 @@ try {
   const root = ReactDOM.createRoot(rootElement);
   root.render(
     <React.StrictMode>
-      <App />
+      <MainApp />
     </React.StrictMode>
   );
 } catch (error) {
