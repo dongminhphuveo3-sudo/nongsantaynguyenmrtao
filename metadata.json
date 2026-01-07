@@ -1,0 +1,9 @@
+
+{
+  "name": "Mr Táo - Đặc Sản Tây Nguyên",
+  "description": "Tinh hoa nông sản sạch từ đại ngàn Tây Nguyên: Cà phê, Mắc ca, Mật ong rừng nguyên chất.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
