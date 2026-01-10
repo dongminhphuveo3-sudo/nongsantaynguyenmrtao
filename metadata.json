@@ -1,9 +1,5 @@
-
 {
-  "name": "Mr Táo - Đặc Sản Tây Nguyên",
-  "description": "Tinh hoa nông sản sạch từ đại ngàn Tây Nguyên: Cà phê, Mắc ca, Mật ong rừng nguyên chất.",
-  "requestFramePermissions": [
-    "camera",
-    "geolocation"
-  ]
+  "name": "Nông Sản Tây Nguyên – Mr Táo",
+  "description": "Website thương mại điện tử chuyên cung cấp các mặt hàng nông sản sạch, uy tín từ vùng Tây Nguyên Việt Nam.",
+  "requestFramePermissions": []
 }

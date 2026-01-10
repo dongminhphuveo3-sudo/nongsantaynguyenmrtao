@@ -1,0 +1,76 @@
+
+import { Product } from './types';
+
+export const PRODUCTS: Product[] = [
+  {
+    id: '1',
+    slug: 'ca-phe-robusta-honey',
+    name: 'Cà Phê Robusta Honey',
+    category: 'Cà phê',
+    price: 250000,
+    unit: 'kg',
+    origin: 'Đắk Lắk',
+    description: 'Hạt cà phê được sơ chế theo phương pháp Honey, mang lại hương vị ngọt thanh và đậm đà đặc trưng.',
+    image: 'https://picsum.photos/id/425/600/600',
+    featured: true,
+  },
+  {
+    id: '2',
+    slug: 'hat-mac-ca-nut-vo',
+    name: 'Hạt Mắc Ca Nứt Vỏ',
+    category: 'Hạt dinh dưỡng',
+    price: 320000,
+    unit: 'kg',
+    origin: 'Lâm Đồng',
+    description: 'Hạt mắc ca loại A, sấy lạnh giữ trọn dinh dưỡng, dễ bóc vỏ.',
+    image: 'https://picsum.photos/id/102/600/600',
+    featured: true,
+  },
+  {
+    id: '3',
+    slug: 'tieu-den-chin-cay',
+    name: 'Tiêu Đen Chín Cây',
+    category: 'Gia vị',
+    price: 180000,
+    unit: 'kg',
+    origin: 'Gia Lai',
+    description: 'Tiêu đen được hái khi chín, phơi khô tự nhiên, cay nồng và thơm phức.',
+    image: 'https://picsum.photos/id/1080/600/600',
+  },
+  {
+    id: '4',
+    slug: 'mat-ong-hoa-ca-phe',
+    name: 'Mật Ong Hoa Cà Phê',
+    category: 'Mật ong',
+    price: 220000,
+    unit: 'lít',
+    origin: 'Kon Tum',
+    description: 'Mật ong nguyên chất 100%, thu hoạch vào mùa hoa cà phê nở rộ.',
+    image: 'https://picsum.photos/id/312/600/600',
+    featured: true,
+  },
+  {
+    id: '5',
+    slug: 'hat-dieu-rang-muoi',
+    name: 'Hạt Điều Rang Muối',
+    category: 'Hạt dinh dưỡng',
+    price: 280000,
+    unit: 'kg',
+    origin: 'Đắk Nông',
+    description: 'Hạt điều vỏ lụa rang củi, giòn rụm, vị bùi béo tự nhiên.',
+    image: 'https://picsum.photos/id/431/600/600',
+  },
+  {
+    id: '6',
+    slug: 'sachi-say-gion',
+    name: 'Sachi Sấy Giòn',
+    category: 'Hạt dinh dưỡng',
+    price: 350000,
+    unit: 'kg',
+    origin: 'Gia Lai',
+    description: 'Siêu thực phẩm giàu Omega-3, tốt cho tim mạch và trí não.',
+    image: 'https://picsum.photos/id/493/600/600',
+  }
+];
+
+export const CATEGORIES = ['Tất cả', 'Cà phê', 'Hạt dinh dưỡng', 'Gia vị', 'Mật ong'];
